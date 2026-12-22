@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><title>player</title>
+<style>
+@font-face{font-family:Fraunces;src:url(/assets/fonts/fraunces-600.woff2);font-weight:600}
+@font-face{font-family:Fraunces;src:url(/assets/fonts/fraunces-italic-400.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:Newsreader;src:url(/assets/fonts/newsreader-400.woff2);font-weight:400}
+@font-face{font-family:Newsreader;src:url(/assets/fonts/newsreader-italic-400.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:Karla;src:url(/assets/fonts/karla-400.woff2);font-weight:400}
+@font-face{font-family:Karla;src:url(/assets/fonts/karla-600.woff2);font-weight:600}
+@font-face{font-family:Karla;src:url(/assets/fonts/karla-700.woff2);font-weight:700}
+body{margin:0;background:#111}canvas{width:100vw;display:block}
+</style>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import * as S from '/engine/sketch.mjs';
+import { draw } from '/project/scenes.mjs';
+const c = document.getElementById('c'), ctx = c.getContext('2d', { alpha: false });
+await Promise.all([...document.fonts].map(f => f.load()));
+S.loadFeather(); S.loadPaper();
+window.renderAt = t => { ctx.setTransform(1,0,0,1,0,0); ctx.globalAlpha = 1; S.setTime(t); draw(ctx, t); S.paperOver(ctx); };
+window.frameJpeg = (t, q = .95) => { window.renderAt(t); return c.toDataURL('image/jpeg', q).slice(23); };
+window.ready = true;
+if (location.hash === '#play') { const { DURATION } = await import('/project/timeline.mjs'); const t0 = performance.now(); (function f() { window.renderAt(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(f); })(); }
+</script></html>
