@@ -1,7 +1,7 @@
 // Motor de desenho "feito à mão" em Canvas 2D. Determinístico: mesmo t => mesmo frame.
 export const W = 1920, H = 1080;
 
-// ---------- marca (tokens de ethosreader.com) ----------
+// ---------- marca padrão (a do exemplo; troque no projeto, veja SKILL.md) ----------
 export const THEMES = {
   paper: { bg: '#f5efe2', surface: '#fdfaf2', ink: '#231e18', soft: '#6b5f4e', hair: '#ddd2bc', accent: '#8c3a2b', dark: 0 },
   sepia: { bg: '#e9dbb9', surface: '#f3e8cc', ink: '#3b2f1e', soft: '#725e42', hair: '#cdba91', accent: '#7a3226', dark: 0 },

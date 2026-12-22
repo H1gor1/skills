@@ -1,4 +1,6 @@
-# Marca Ethos
+# Exemplo de ficha de marca: Ethos
+
+Vale só para o exemplo. Para outro produto, monte uma ficha igual com os dados dele.
 
 Extraído do CSS e do texto de https://ethosreader.com em 21/12/2026. Confira o site antes de usar preços, plataformas ou chamadas.
 
@@ -23,7 +25,7 @@ Capas: `#b98a5e`, `#7a5a3c`. Sem azul, roxo ou preto puro no vídeo. Já estão 
 
 ## Logo
 
-Pena vinho à esquerda de "Ethos". No site a pena tem quase a altura do corpo da fonte e o espaço é de 1/3 dele. `assets/ethos-icon.svg` é o ícone com fundo; o contorno está em `FEATHER_D`. No logo final, sem contorno, sem hachura e sem rosto. Durante a atuação ela pode ter contorno e curvar.
+Pena vinho à esquerda de "Ethos". No site a pena tem quase a altura do corpo da fonte e o espaço é de 1/3 dele. `templates/exemplo-ethos/icone.svg` é o ícone com fundo; o contorno está em `FEATHER_D`. No logo final, sem contorno, sem hachura e sem rosto. Durante a atuação ela pode ter contorno e curvar.
 
 ## O que o site afirma
 

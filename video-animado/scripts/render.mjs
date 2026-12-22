@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const SKILL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; };
-const project = path.resolve(arg('project', path.join(SKILL, 'templates/trailer'))), out = path.resolve(arg('out', 'trailer.mp4'));
+const project = path.resolve(arg('project', path.join(SKILL, 'templates/exemplo-ethos'))), out = path.resolve(arg('out', 'video.mp4'));
 const fps = +arg('fps', 24), workers = +arg('workers', 3);
 const { DURATION } = await import(pathToFileURL(path.join(project, 'timeline.mjs')));
 
@@ -33,7 +33,7 @@ const srv = http.createServer((q, r) => {
 await new Promise(r => srv.listen(0, '127.0.0.1', r)); const url = `http://127.0.0.1:${srv.address().port}/engine/player.html`;
 if (process.argv.includes('--serve')) { console.log(url + '#play'); await new Promise(() => {}); }
 
-const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'ethos-render-'));
+const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'video-animado-'));
 const chrome = spawn(browser, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${prof}`, '--no-first-run', '--no-default-browser-check', '--disable-extensions', '--disable-background-networking', '--hide-scrollbars', '--force-color-profile=srgb', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
 const wsUrl = await new Promise((res, rej) => { let b = ''; chrome.stderr.on('data', d => { b += d; const m = b.match(/ws:\/\/\S+/); if (m) res(m[0]); }); setTimeout(() => rej(new Error('Chrome não respondeu\n' + b)), 30000).unref(); });
 const ws = new WebSocket(wsUrl); await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });

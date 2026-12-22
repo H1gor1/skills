@@ -40,13 +40,13 @@ Medido em `full.mp4`: 1280x720, 24 fps, 766 frames, 31,98 s. Folhas a 2 fps do v
 1. **Íris:** a forma central cresce e contém a próxima cena.
 2. **Metamorfose:** os mesmos pontos ou partículas se reorganizam.
 3. **Seguir a linha:** a câmera corre junto de um traço até a próxima cena.
-4. **Clarão de papel:** 2 frames em negativo. Forte. **Para o Ethos, evite**: o pedido é suavidade.
+4. **Clarão de papel:** 2 frames em negativo. Forte; evite quando o pedido for suavidade.
 
 ## Som
 
-Quase silêncio no primeiro 0,7 s, passos leves até os 3 s, música cheia a partir da primeira viagem e uma nota final com o personagem. -13,9 LUFS. No Ethos: mais suave e mais baixo, cerca de -15,5.
+Quase silêncio no primeiro 0,7 s, passos leves até os 3 s, música cheia a partir da primeira viagem e uma nota final com o personagem. -13,9 LUFS. Para um vídeo suave, mire em -15,5.
 
-## Tradução para o Ethos
+## Exemplo de tradução para uma marca (Ethos, leitor de livros)
 
 | Referência | Ethos |
 |---|---|
@@ -56,4 +56,4 @@ Quase silêncio no primeiro 0,7 s, passos leves até os 3 s, música cheia a par
 | arco-íris e roxo | sépia, vinho e âmbar |
 | volta ao personagem | o fio da leitura se redesenha como a pena da logo |
 
-Roteiro do modelo (33 s): pena desenha um livro > ponto final > trem na noite, com fumaça de letras > lua > celular > claro, sépia, noturno > fio até o site > Kindle > três telas > o fio vira a pena > marca e chamada.
+Roteiro do exemplo (33 s): pena desenha um livro > ponto final > trem na noite, com fumaça de letras > lua > celular > claro, sépia, noturno > fio até o site > Kindle > três telas > o fio vira a pena > marca e chamada.
